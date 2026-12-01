@@ -43,7 +43,10 @@ export function adviseSchema(snapshot: SchemaSnapshot): Recommendation[] {
         evidence: r.provenance === "verified" ? "measured" : "speculative",
         tables: [r.fromTable, r.toTable],
         title: `Index ${r.fromTable}(${r.fromColumns.join(", ")})`,
-        rationale: `${r.provenance === "verified" ? "Foreign key" : "Likely join column"} without a supporting index. Joins and cascading deletes will scan ${r.fromTable}.`,
+        rationale:
+          r.provenance === "verified"
+            ? `Foreign key without a supporting index. Joins and cascading deletes will scan ${r.fromTable}.`
+            : `Likely join column without a supporting index. Joins on it will scan ${r.fromTable}.`,
         sql: `create index concurrently on ${r.fromTable} (${r.fromColumns.join(", ")});`,
       });
     }
