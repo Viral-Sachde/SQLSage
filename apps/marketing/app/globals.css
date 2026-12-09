@@ -801,3 +801,8 @@ section[id] { scroll-margin-top: 64px; }
   .kinds { grid-template-columns: 1fr 1fr; }
   .kind { padding: 12px; } .kind b { font-size: 16px; } .kind > span:last-child { font-size: 12px; }
 }
+/* header + mobile page bar stick as one unit: no gap on any device */
+.topbar { position: sticky; top: 0; z-index: 20; }
+.topbar .nav, .topbar .mnav { position: relative !important; top: auto !important; }
+.kind.on, .kind.on b, .kind.on > span:last-child { color: var(--t); }
+.kind.on .sq { background: var(--t) !important; }

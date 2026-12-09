@@ -30,7 +30,7 @@ export default function TicketComposer({ issues }: { issues: string }) {
         <fieldset className="kinds">
           <legend className="mono">01 · WHAT’S THIS ABOUT</legend>
           {KINDS.map((k, i) => (
-            <button type="button" key={k.k} className={`kind ${i === ki ? "on" : ""}`} onClick={() => pick(i)} aria-pressed={i === ki} style={{ ["--c" as string]: k.c }}>
+            <button type="button" key={k.k} className={`kind ${i === ki ? "on" : ""}`} onClick={() => pick(i)} aria-pressed={i === ki} style={{ ["--c" as string]: k.c, ["--t" as string]: k.c === "#e5002d" || k.c === "#038CFF" ? "#fff" : "#131313" }}>
               <span className="sq" style={{ background: k.c }} />
               <b>{k.label}</b>
               <span>{k.hint}</span>

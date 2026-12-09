@@ -21,6 +21,7 @@ export default function SiteHeader({ demo }: { demo: string }) {
         <span>{TICK}</span>
         <span>{TICK}</span>
       </div>
+      <div className="topbar">
       <header className="nav">
         <Link href="/" aria-label="SQLsage home"><Wordmark /></Link>
         <nav aria-label="Primary">
@@ -38,6 +39,7 @@ export default function SiteHeader({ demo }: { demo: string }) {
           <Link key={href} href={href} className={path === href ? "on" : ""}>{label}</Link>
         ))}
       </nav>
+      </div>
     </>
   );
 }
