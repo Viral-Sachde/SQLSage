@@ -52,3 +52,14 @@ Short, concrete, second person. State what it does and what it will not do. No "
 
 ## Motion
 Short state transitions only (pulse on "processing", bar widths, packets on the agent map, ticker). All motion is disabled under `prefers-reduced-motion`.
+
+## Pages
+Shared chrome (ticker, header, footer) lives in `app/layout.tsx`; every sub-page opens with `PageHero` (copy left, square collage with the page number right).
+
+| Page | Signature components |
+| --- | --- |
+| `/` | Agent map, Audit, Optimize, Scale, Ask demos |
+| `/features` | Check matrix (30 checks as a periodic table, filter by category), audit pipeline stepper, bento of six capabilities with mini visuals, CLI/SDK/Web tabs |
+| `/about` | Origin story as a `git log` with rail and expandable commits, six principles that flip into SQL constraints, five-layer architecture stack |
+| `/security` | "Six walls" defence bars that rise by layer, egress policy simulator (hosted vs local model), "try to break it" statement guard |
+| `/contact` | Ticket composer with live ticket preview that opens a prefilled GitHub issue, channel cards, FAQ accordion |

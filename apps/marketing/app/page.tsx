@@ -1,14 +1,11 @@
 import AskDemo from "@/components/AskDemo";
 import AuditDemo from "@/components/AuditDemo";
-import Footer from "@/components/Footer";
 import HeroAgent from "@/components/HeroAgent";
-import { Wordmark } from "@/components/Logo";
 import QueryDemo from "@/components/QueryDemo";
 import ScaleDemo from "@/components/ScaleDemo";
 import { checker, diamonds } from "@/components/patterns";
 
-const GITHUB = "https://github.com/Viral-Sachde/SQLSage";
-const DEMO = process.env.NEXT_PUBLIC_DEMO_URL ?? "http://localhost:3000";
+import { DEMO, GITHUB } from "@/lib/site";
 
 const PINK = "#FF63A5", BLUE = "#038CFF", CYAN = "#00C2FF", ORANGE = "#FF8F14", TEAL = "#0DB5B0", CORAL = "#FF8A65", GREEN = "#22D17B", YELLOW = "#FFD21F";
 
@@ -21,26 +18,10 @@ const TRUST = [
   { t: "You set the egress", d: "Choose what may leave: nothing, schema only, or schema and results.", bg: checker(CYAN, BLUE) },
 ];
 
-const TICK = "AI AGENT FOR DATABASE AUDITS · ANY DATABASE · ANY DATA SERVICE · FINDS SLOW QUERIES · REWRITES THEM · TELLS YOU WHAT BREAKS AT SCALE · WRITES NOTHING · ";
 
 export default function Page() {
   return (
     <>
-      <div className="ticker mono" aria-hidden>
-        <span>{TICK}</span>
-        <span>{TICK}</span>
-      </div>
-      <header className="nav">
-        <a href="#top" aria-label="SQLsage home"><Wordmark /></a>
-        <nav aria-label="Primary">
-          <a href="#audit"><i className="mono">01</i>Audit</a>
-          <a href="#optimize"><i className="mono">02</i>Optimize</a>
-          <a href="#scale"><i className="mono">03</i>Scale</a>
-          <a href="#ask"><i className="mono">04</i>Ask</a>
-        </nav>
-        <a className="btn btn-pink sm" href={DEMO}>Open the app</a>
-      </header>
-
       <main id="top">
         {/* 1 · HERO */}
         <section className="hero">
@@ -142,7 +123,6 @@ export default function Page() {
         </section>
       </main>
 
-      <Footer github={GITHUB} demo={DEMO} />
     </>
   );
 }

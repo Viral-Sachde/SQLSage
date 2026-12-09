@@ -38,10 +38,17 @@ export default function Footer({ github, demo }: { github: string; demo: string 
 
         <nav className="foot-links" aria-label="Footer">
           <p className="mono foot-eyebrow">PRODUCT</p>
-          <a href="#audit">Audit</a>
-          <a href="#optimize">Optimize</a>
-          <a href="#scale">Scale</a>
-          <a href="#ask">Ask</a>
+          <a href="/#audit">Audit</a>
+          <a href="/#optimize">Optimize</a>
+          <a href="/#scale">Scale</a>
+          <a href="/#ask">Ask</a>
+        </nav>
+        <nav className="foot-links" aria-label="Company">
+          <p className="mono foot-eyebrow">COMPANY</p>
+          <a href="/features">Features</a>
+          <a href="/about">About</a>
+          <a href="/security">Security</a>
+          <a href="/contact">Contact</a>
         </nav>
         <nav className="foot-links" aria-label="Elsewhere">
           <p className="mono foot-eyebrow">ELSEWHERE</p>
